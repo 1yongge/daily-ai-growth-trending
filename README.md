@@ -12,7 +12,7 @@
 
 | 更新时间 | 榜单数量 | 查询范围 |
 |---|---:|---|
-| `2026-11-30 17:41:37 UTC+8` | **20** | `topic:ai archived:false is:public created:>=2026-10-31 stars:>10` |
+| `2026-12-02 01:12:58 UTC+8` | **20** | `topic:ai archived:false is:public created:>=2026-11-01 stars:>10` |
 
 > [!NOTE]
 > 本榜单通过对比每日快照，计算最近 30 天的星标增长数量 ($\Delta Stars$) 进行排序，旨在发现处于【快速爆发期】的新项目。
@@ -21,7 +21,7 @@
 
 ### 🥇 Top 1 · [XinaTian/MROffice](https://github.com/XinaTian/MROffice)
 
-**本月涨星**: +5952 | **总星数**: 5952 | **Language**: TypeScript | **Updated**: 2026-11-30
+**本月涨星**: +4914 | **总星数**: 4914 | **Language**: TypeScript | **Updated**: 2026-12-01
 
 **项目简介**：这是一个智能体项目，用于把 MCP/OpenAPI 能力快速转成命令行工具。
 
@@ -31,7 +31,7 @@
 
 ### 🥈 Top 2 · [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm)
 
-**本月涨星**: +2714 | **总星数**: 2714 | **Language**: Python | **Updated**: 2026-11-30
+**本月涨星**: +3041 | **总星数**: 3041 | **Language**: Python | **Updated**: 2026-12-01
 
 **项目简介**：这是一个AI 项目，关注该方向的工程实践。
 
@@ -41,7 +41,7 @@
 
 ### 🥉 Top 3 · [TIGER-AI-Lab/WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench)
 
-**本月涨星**: +857 | **总星数**: 857 | **Language**: Python | **Updated**: 2026-11-30
+**本月涨星**: +877 | **总星数**: 877 | **Language**: Python | **Updated**: 2026-12-01
 
 **项目简介**：这是一个智能体项目，关注该方向的工程实践。
 
@@ -53,36 +53,36 @@
 
 | # | Project | Growth | Total Stars | Language | 项目简介 | Updated |
 |---:|---|---:|---:|---|---|---|
-| 1 | [XinaTian/MROffice](https://github.com/XinaTian/MROffice) | 📈 +5952 | ⭐ 5952 | TypeScript | 这是一个智能体项目，用于把 MCP/OpenAPI 能力快速转成命令行工… | 2026-11-30 |
-| 2 | [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) | 📈 +2714 | ⭐ 2714 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-11-30 |
-| 3 | [TIGER-AI-Lab/WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) | 📈 +857 | ⭐ 857 | Python | 这是一个智能体项目，关注该方向的工程实践。 | 2026-11-30 |
-| 4 | [beiwocaishijia/gezhi-sheets](https://github.com/beiwocaishijia/gezhi-sheets) | 📈 +605 | ⭐ 605 | JavaScript | 这是一个AI 项目，关注该方向的工程实践。 | 2026-11-27 |
-| 5 | [thesysdev/opendashboards](https://github.com/thesysdev/opendashboards) | 📈 +533 | ⭐ 533 | TypeScript | 这是一个AI 项目，关注该方向的工程实践。 | 2026-11-30 |
-| 6 | [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) | 📈 +459 | ⭐ 459 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-11-30 |
+| 1 | [XinaTian/MROffice](https://github.com/XinaTian/MROffice) | 📈 +4914 | ⭐ 4914 | TypeScript | 这是一个智能体项目，用于把 MCP/OpenAPI 能力快速转成命令行工… | 2026-12-01 |
+| 2 | [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) | 📈 +3041 | ⭐ 3041 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-01 |
+| 3 | [TIGER-AI-Lab/WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) | 📈 +877 | ⭐ 877 | Python | 这是一个智能体项目，关注该方向的工程实践。 | 2026-12-01 |
+| 4 | [beiwocaishijia/gezhi-sheets](https://github.com/beiwocaishijia/gezhi-sheets) | 📈 +607 | ⭐ 607 | JavaScript | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-01 |
+| 5 | [thesysdev/opendashboards](https://github.com/thesysdev/opendashboards) | 📈 +537 | ⭐ 537 | TypeScript | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-01 |
+| 6 | [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) | 📈 +484 | ⭐ 484 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-01 |
 | 7 | [mrhlaingbwardev/agentic-hacking-skills](https://github.com/mrhlaingbwardev/agentic-hacking-skills) | 📈 +330 | ⭐ 330 | JavaScript | 这是一个智能体项目，用于把 MCP/OpenAPI 能力快速转成命令行工… | 2026-11-25 |
-| 8 | [mankidev/codixel](https://github.com/mankidev/codixel) | 📈 +297 | ⭐ 297 | JavaScript | 这是一个AI 项目，关注该方向的工程实践。 | 2026-11-30 |
+| 8 | [drawbridgeoasis19/gpt-sovits-local-ai-x64](https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64) | 📈 +296 | ⭐ 296 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-01 |
 | 9 | [YellowLaborerMarket/Gemini-Config-Checker-](https://github.com/YellowLaborerMarket/Gemini-Config-Checker-) | 📈 +256 | ⭐ 256 | Makefile | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
 | 10 | [weightcashiercupola/Gemini-Config-Checker-](https://github.com/weightcashiercupola/Gemini-Config-Checker-) | 📈 +255 | ⭐ 255 | Makefile | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
 | 11 | [WingDataVacuum/Gemini-Config-Checker-](https://github.com/WingDataVacuum/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Makefile | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
 | 12 | [TypeTyrantScheme/Gemini-Config-Checker-](https://github.com/TypeTyrantScheme/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Makefile | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
-| 13 | [Violetnyudress/Gemini-Config-Checker-](https://github.com/Violetnyudress/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Go | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
-| 14 | [Visionbeyondtrack/Gemini-Config-Checker-](https://github.com/Visionbeyondtrack/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Makefile | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
-| 15 | [WinnerSpecialist/Gemini-Config-Checker-](https://github.com/WinnerSpecialist/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Makefile | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
+| 13 | [WinnerSpecialist/Gemini-Config-Checker-](https://github.com/WinnerSpecialist/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Makefile | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
+| 14 | [Violetnyudress/Gemini-Config-Checker-](https://github.com/Violetnyudress/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Go | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
+| 15 | [Visionbeyondtrack/Gemini-Config-Checker-](https://github.com/Visionbeyondtrack/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Makefile | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-12-01 |
 | 16 | [WireProvostPucker/Gemini-Config-Checker-](https://github.com/WireProvostPucker/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Makefile | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
-| 17 | [weldbladesmithwharf/Gemini-Config-Checker-](https://github.com/weldbladesmithwharf/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Makefile | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
-| 18 | [WindowStaffGate11/Gemini-Config-Checker-](https://github.com/WindowStaffGate11/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Makefile | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
-| 19 | [WerewolfEmuHub/Gemini-Config-Checker-](https://github.com/WerewolfEmuHub/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Go | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
-| 20 | [WestLocksmithSpout/Gemini-Config-Checker-](https://github.com/WestLocksmithSpout/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Go | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
+| 17 | [VortexHostFeel/Gemini-Config-Checker-](https://github.com/VortexHostFeel/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Makefile | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
+| 18 | [weldbladesmithwharf/Gemini-Config-Checker-](https://github.com/weldbladesmithwharf/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Makefile | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
+| 19 | [WindowStaffGate11/Gemini-Config-Checker-](https://github.com/WindowStaffGate11/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Makefile | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
+| 20 | [WerewolfEmuHub/Gemini-Config-Checker-](https://github.com/WerewolfEmuHub/Gemini-Config-Checker-) | 📈 +253 | ⭐ 253 | Go | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-11-29 |
 
 ## Project Details
 
 <details>
-<summary><strong>1. XinaTian/MROffice</strong> · 📈 +5952 · ⭐ 5952 · TypeScript</summary>
+<summary><strong>1. XinaTian/MROffice</strong> · 📈 +4914 · ⭐ 4914 · TypeScript</summary>
 
 - **Repository**: https://github.com/XinaTian/MROffice
 - **Owner**: `XinaTian`
 - **Created**: `2026-11-10`
-- **Updated**: `2026-11-30`
+- **Updated**: `2026-12-01`
 - **Topics**: 人工智能 / AI 智能体 / Claude Code / codex / copilot / cursor
 - **项目简介**: 这是一个智能体项目，用于把 MCP/OpenAPI 能力快速转成命令行工具。
 - **适用场景**: 适合做 AI 智能体、自动执行和多 Agent 协作
@@ -90,12 +90,12 @@
 </details>
 
 <details>
-<summary><strong>2. opensetlabs/openset-llm</strong> · 📈 +2714 · ⭐ 2714 · Python</summary>
+<summary><strong>2. opensetlabs/openset-llm</strong> · 📈 +3041 · ⭐ 3041 · Python</summary>
 
 - **Repository**: https://github.com/opensetlabs/openset-llm
 - **Owner**: `opensetlabs`
 - **Created**: `2026-11-13`
-- **Updated**: `2026-11-30`
+- **Updated**: `2026-12-01`
 - **Topics**: 人工智能 / avx512 / cpu-inference / edge-ai / gguf / inference-engine
 - **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
 - **适用场景**: 适合关注 AI 新项目、产品形态和工程实现思路
@@ -103,12 +103,12 @@
 </details>
 
 <details>
-<summary><strong>3. TIGER-AI-Lab/WebsiteBench</strong> · 📈 +857 · ⭐ 857 · Python</summary>
+<summary><strong>3. TIGER-AI-Lab/WebsiteBench</strong> · 📈 +877 · ⭐ 877 · Python</summary>
 
 - **Repository**: https://github.com/TIGER-AI-Lab/WebsiteBench
 - **Owner**: `TIGER-AI-Lab`
 - **Created**: `2026-11-04`
-- **Updated**: `2026-11-30`
+- **Updated**: `2026-12-01`
 - **Topics**: agent-evaluation / 人工智能 / AI 智能体 / benchmark / benchmarking / browser-automation
 - **项目简介**: 这是一个智能体项目，关注该方向的工程实践。
 - **适用场景**: 适合做 AI 智能体、自动执行和多 Agent 协作
@@ -116,12 +116,12 @@
 </details>
 
 <details>
-<summary><strong>4. beiwocaishijia/gezhi-sheets</strong> · 📈 +605 · ⭐ 605 · JavaScript</summary>
+<summary><strong>4. beiwocaishijia/gezhi-sheets</strong> · 📈 +607 · ⭐ 607 · JavaScript</summary>
 
 - **Repository**: https://github.com/beiwocaishijia/gezhi-sheets
 - **Owner**: `beiwocaishijia`
 - **Created**: `2026-11-09`
-- **Updated**: `2026-11-27`
+- **Updated**: `2026-12-01`
 - **Topics**: 人工智能 / deepseek / javascript / kimi / qwen / spreadsheet
 - **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
 - **适用场景**: 适合关注 AI 新项目、产品形态和工程实现思路
@@ -129,12 +129,12 @@
 </details>
 
 <details>
-<summary><strong>5. thesysdev/opendashboards</strong> · 📈 +533 · ⭐ 533 · TypeScript</summary>
+<summary><strong>5. thesysdev/opendashboards</strong> · 📈 +537 · ⭐ 537 · TypeScript</summary>
 
 - **Repository**: https://github.com/thesysdev/opendashboards
 - **Owner**: `thesysdev`
 - **Created**: `2026-11-06`
-- **Updated**: `2026-11-30`
+- **Updated**: `2026-12-01`
 - **Topics**: 人工智能 / analytics / Claude / dashboard / dashboards
 - **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
 - **适用场景**: 适合关注 AI 新项目、产品形态和工程实现思路
@@ -142,12 +142,12 @@
 </details>
 
 <details>
-<summary><strong>6. google-deepmind/robotics-antigravity-plugin</strong> · 📈 +459 · ⭐ 459 · Python</summary>
+<summary><strong>6. google-deepmind/robotics-antigravity-plugin</strong> · 📈 +484 · ⭐ 484 · Python</summary>
 
 - **Repository**: https://github.com/google-deepmind/robotics-antigravity-plugin
 - **Owner**: `google-deepmind`
 - **Created**: `2026-11-16`
-- **Updated**: `2026-11-30`
+- **Updated**: `2026-12-01`
 - **Topics**: 人工智能 / antigravity / gemini / mujoco / robotics
 - **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
 - **适用场景**: 适合做 AI 智能体、自动执行和多 Agent 协作
@@ -168,15 +168,15 @@
 </details>
 
 <details>
-<summary><strong>8. mankidev/codixel</strong> · 📈 +297 · ⭐ 297 · JavaScript</summary>
+<summary><strong>8. drawbridgeoasis19/gpt-sovits-local-ai-x64</strong> · 📈 +296 · ⭐ 296 · Python</summary>
 
-- **Repository**: https://github.com/mankidev/codixel
-- **Owner**: `mankidev`
-- **Created**: `2026-10-31`
-- **Updated**: `2026-11-30`
-- **Topics**: 8bit / agent-skills / 人工智能 / ai-art / Claude Code / claude-skill
+- **Repository**: https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64
+- **Owner**: `drawbridgeoasis19`
+- **Created**: `2026-11-30`
+- **Updated**: `2026-12-01`
+- **Topics**: 人工智能 / desktop / download / free / gpt / gpt-sovits-local-ai
 - **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
-- **适用场景**: 适合做 AI 编程、项目脚手架和开发工作台
+- **适用场景**: 适合关注 AI 新项目、产品形态和工程实现思路
 
 </details>
 
@@ -233,7 +233,20 @@
 </details>
 
 <details>
-<summary><strong>13. Violetnyudress/Gemini-Config-Checker-</strong> · 📈 +253 · ⭐ 253 · Go</summary>
+<summary><strong>13. WinnerSpecialist/Gemini-Config-Checker-</strong> · 📈 +253 · ⭐ 253 · Makefile</summary>
+
+- **Repository**: https://github.com/WinnerSpecialist/Gemini-Config-Checker-
+- **Owner**: `WinnerSpecialist`
+- **Created**: `2026-11-15`
+- **Updated**: `2026-11-29`
+- **Topics**: 人工智能 / ai-search / aichecker / chatgpt / 命令行 / config-checker
+- **项目简介**: 这是一个自动化与效率工具项目，关注该方向的工程实践。
+- **适用场景**: 适合做自动化流程、命令行工具和研发提效
+
+</details>
+
+<details>
+<summary><strong>14. Violetnyudress/Gemini-Config-Checker-</strong> · 📈 +253 · ⭐ 253 · Go</summary>
 
 - **Repository**: https://github.com/Violetnyudress/Gemini-Config-Checker-
 - **Owner**: `Violetnyudress`
@@ -246,25 +259,12 @@
 </details>
 
 <details>
-<summary><strong>14. Visionbeyondtrack/Gemini-Config-Checker-</strong> · 📈 +253 · ⭐ 253 · Makefile</summary>
+<summary><strong>15. Visionbeyondtrack/Gemini-Config-Checker-</strong> · 📈 +253 · ⭐ 253 · Makefile</summary>
 
 - **Repository**: https://github.com/Visionbeyondtrack/Gemini-Config-Checker-
 - **Owner**: `Visionbeyondtrack`
 - **Created**: `2026-11-15`
-- **Updated**: `2026-11-29`
-- **Topics**: 人工智能 / ai-search / aichecker / chatgpt / 命令行 / config-checker
-- **项目简介**: 这是一个自动化与效率工具项目，关注该方向的工程实践。
-- **适用场景**: 适合做自动化流程、命令行工具和研发提效
-
-</details>
-
-<details>
-<summary><strong>15. WinnerSpecialist/Gemini-Config-Checker-</strong> · 📈 +253 · ⭐ 253 · Makefile</summary>
-
-- **Repository**: https://github.com/WinnerSpecialist/Gemini-Config-Checker-
-- **Owner**: `WinnerSpecialist`
-- **Created**: `2026-11-15`
-- **Updated**: `2026-11-29`
+- **Updated**: `2026-12-01`
 - **Topics**: 人工智能 / ai-search / aichecker / chatgpt / 命令行 / config-checker
 - **项目简介**: 这是一个自动化与效率工具项目，关注该方向的工程实践。
 - **适用场景**: 适合做自动化流程、命令行工具和研发提效
@@ -285,7 +285,20 @@
 </details>
 
 <details>
-<summary><strong>17. weldbladesmithwharf/Gemini-Config-Checker-</strong> · 📈 +253 · ⭐ 253 · Makefile</summary>
+<summary><strong>17. VortexHostFeel/Gemini-Config-Checker-</strong> · 📈 +253 · ⭐ 253 · Makefile</summary>
+
+- **Repository**: https://github.com/VortexHostFeel/Gemini-Config-Checker-
+- **Owner**: `VortexHostFeel`
+- **Created**: `2026-11-15`
+- **Updated**: `2026-11-29`
+- **Topics**: 人工智能 / ai-search / aichecker / chatgpt / 命令行 / config-checker
+- **项目简介**: 这是一个自动化与效率工具项目，关注该方向的工程实践。
+- **适用场景**: 适合做自动化流程、命令行工具和研发提效
+
+</details>
+
+<details>
+<summary><strong>18. weldbladesmithwharf/Gemini-Config-Checker-</strong> · 📈 +253 · ⭐ 253 · Makefile</summary>
 
 - **Repository**: https://github.com/weldbladesmithwharf/Gemini-Config-Checker-
 - **Owner**: `weldbladesmithwharf`
@@ -298,7 +311,7 @@
 </details>
 
 <details>
-<summary><strong>18. WindowStaffGate11/Gemini-Config-Checker-</strong> · 📈 +253 · ⭐ 253 · Makefile</summary>
+<summary><strong>19. WindowStaffGate11/Gemini-Config-Checker-</strong> · 📈 +253 · ⭐ 253 · Makefile</summary>
 
 - **Repository**: https://github.com/WindowStaffGate11/Gemini-Config-Checker-
 - **Owner**: `WindowStaffGate11`
@@ -311,23 +324,10 @@
 </details>
 
 <details>
-<summary><strong>19. WerewolfEmuHub/Gemini-Config-Checker-</strong> · 📈 +253 · ⭐ 253 · Go</summary>
+<summary><strong>20. WerewolfEmuHub/Gemini-Config-Checker-</strong> · 📈 +253 · ⭐ 253 · Go</summary>
 
 - **Repository**: https://github.com/WerewolfEmuHub/Gemini-Config-Checker-
 - **Owner**: `WerewolfEmuHub`
-- **Created**: `2026-11-15`
-- **Updated**: `2026-11-29`
-- **Topics**: 人工智能 / ai-search / aichecker / chatgpt / 命令行 / config-checker
-- **项目简介**: 这是一个自动化与效率工具项目，关注该方向的工程实践。
-- **适用场景**: 适合做自动化流程、命令行工具和研发提效
-
-</details>
-
-<details>
-<summary><strong>20. WestLocksmithSpout/Gemini-Config-Checker-</strong> · 📈 +253 · ⭐ 253 · Go</summary>
-
-- **Repository**: https://github.com/WestLocksmithSpout/Gemini-Config-Checker-
-- **Owner**: `WestLocksmithSpout`
 - **Created**: `2026-11-15`
 - **Updated**: `2026-11-29`
 - **Topics**: 人工智能 / ai-search / aichecker / chatgpt / 命令行 / config-checker
