@@ -12,7 +12,7 @@
 
 | 更新时间 | 榜单数量 | 查询范围 |
 |---|---:|---|
-| `2026-12-12 23:29:59 UTC+8` | **20** | `topic:ai archived:false is:public created:>=2026-11-12 stars:>10` |
+| `2026-12-13 22:18:39 UTC+8` | **20** | `topic:ai archived:false is:public created:>=2026-11-13 stars:>10` |
 
 > [!NOTE]
 > 本榜单通过对比每日快照，计算最近 30 天的星标增长数量 ($\Delta Stars$) 进行排序，旨在发现处于【快速爆发期】的新项目。
@@ -21,7 +21,7 @@
 
 ### 🥇 Top 1 · [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm)
 
-**本月涨星**: +2946 | **总星数**: 2946 | **Language**: Python | **Updated**: 2026-12-12
+**本月涨星**: +2980 | **总星数**: 2980 | **Language**: Python | **Updated**: 2026-12-13
 
 **项目简介**：这是一个AI 项目，关注该方向的工程实践。
 
@@ -31,7 +31,7 @@
 
 ### 🥈 Top 2 · [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote)
 
-**本月涨星**: +2351 | **总星数**: 2351 | **Language**: TypeScript | **Updated**: 2026-12-12
+**本月涨星**: +2657 | **总星数**: 2657 | **Language**: TypeScript | **Updated**: 2026-12-13
 
 **项目简介**：这是一个搜索与工具接入项目，关注该方向的工程实践。
 
@@ -41,7 +41,7 @@
 
 ### 🥉 Top 3 · [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut)
 
-**本月涨星**: +2310 | **总星数**: 2310 | **Language**: Python | **Updated**: 2026-12-12
+**本月涨星**: +2317 | **总星数**: 2317 | **Language**: Python | **Updated**: 2026-12-13
 
 **项目简介**：这是一个AI 项目，关注该方向的工程实践。
 
@@ -53,36 +53,36 @@
 
 | # | Project | Growth | Total Stars | Language | 项目简介 | Updated |
 |---:|---|---:|---:|---|---|---|
-| 1 | [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) | 📈 +2946 | ⭐ 2946 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-12 |
-| 2 | [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | 📈 +2351 | ⭐ 2351 | TypeScript | 这是一个搜索与工具接入项目，关注该方向的工程实践。 | 2026-12-12 |
-| 3 | [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut) | 📈 +2310 | ⭐ 2310 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-12 |
-| 4 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | 📈 +1023 | ⭐ 1023 | Rust | 这是一个智能体项目，关注该方向的工程实践。 | 2026-12-12 |
-| 5 | [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue) | 📈 +862 | ⭐ 862 | Typst | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-12 |
-| 6 | [DominikScholz/walzer](https://github.com/DominikScholz/walzer) | 📈 +741 | ⭐ 741 | TypeScript | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-12 |
+| 1 | [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) | 📈 +2980 | ⭐ 2980 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-13 |
+| 2 | [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | 📈 +2657 | ⭐ 2657 | TypeScript | 这是一个搜索与工具接入项目，关注该方向的工程实践。 | 2026-12-13 |
+| 3 | [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut) | 📈 +2317 | ⭐ 2317 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-13 |
+| 4 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | 📈 +1146 | ⭐ 1146 | Rust | 这是一个智能体项目，关注该方向的工程实践。 | 2026-12-13 |
+| 5 | [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue) | 📈 +900 | ⭐ 900 | Typst | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-13 |
+| 6 | [DominikScholz/walzer](https://github.com/DominikScholz/walzer) | 📈 +772 | ⭐ 772 | TypeScript | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-13 |
 | 7 | [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender) | 📈 +716 | ⭐ 716 | 未识别 | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-12 |
-| 8 | [Taocrypt/MicMask](https://github.com/Taocrypt/MicMask) | 📈 +650 | ⭐ 650 | Kotlin | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-12 |
-| 9 | [wzc520pyfm/open-intelligent-ui](https://github.com/wzc520pyfm/open-intelligent-ui) | 📈 +644 | ⭐ 644 | TypeScript | 这是一个智能体项目，关注该方向的工程实践。 | 2026-12-12 |
-| 10 | [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) | 📈 +562 | ⭐ 562 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-12 |
-| 11 | [genalyu/office-cursor](https://github.com/genalyu/office-cursor) | 📈 +486 | ⭐ 486 | Swift | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-12-12 |
-| 12 | [sherwinvishesh/Intelligent-Model-Router](https://github.com/sherwinvishesh/Intelligent-Model-Router) | 📈 +445 | ⭐ 445 | Python | 这是一个智能体项目，关注该方向的工程实践。 | 2026-12-12 |
-| 13 | [d3xvn/pawn](https://github.com/d3xvn/pawn) | 📈 +366 | ⭐ 366 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-12 |
-| 14 | [DicSeek/gemlatch](https://github.com/DicSeek/gemlatch) | 📈 +314 | ⭐ 314 | Rust | 这是一个搜索与工具接入项目，用于把 MCP/OpenAPI 能力快速转成… | 2026-12-12 |
-| 15 | [piomin/ai-software-factory](https://github.com/piomin/ai-software-factory) | 📈 +303 | ⭐ 303 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-12 |
-| 16 | [sao-coding/locus](https://github.com/sao-coding/locus) | 📈 +300 | ⭐ 300 | Rust | 这是一个搜索与工具接入项目，关注该方向的工程实践。 | 2026-12-12 |
-| 17 | [phil-haderer/pxc](https://github.com/phil-haderer/pxc) | 📈 +290 | ⭐ 290 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-12 |
-| 18 | [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) | 📈 +272 | ⭐ 272 | COBOL | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-11 |
-| 19 | [sunsky007007-tech/sky-memo](https://github.com/sunsky007007-tech/sky-memo) | 📈 +261 | ⭐ 261 | C | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-12 |
-| 20 | [7wdn/7paws](https://github.com/7wdn/7paws) | 📈 +258 | ⭐ 258 | Rust | 这是一个搜索与工具接入项目，用于把 MCP/OpenAPI 能力快速转成… | 2026-12-12 |
+| 8 | [Taocrypt/MicMask](https://github.com/Taocrypt/MicMask) | 📈 +692 | ⭐ 692 | Kotlin | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-13 |
+| 9 | [wzc520pyfm/open-intelligent-ui](https://github.com/wzc520pyfm/open-intelligent-ui) | 📈 +652 | ⭐ 652 | TypeScript | 这是一个智能体项目，关注该方向的工程实践。 | 2026-12-13 |
+| 10 | [sherwinvishesh/Intelligent-Model-Router](https://github.com/sherwinvishesh/Intelligent-Model-Router) | 📈 +611 | ⭐ 611 | Python | 这是一个智能体项目，关注该方向的工程实践。 | 2026-12-13 |
+| 11 | [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) | 📈 +566 | ⭐ 566 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-13 |
+| 12 | [genalyu/office-cursor](https://github.com/genalyu/office-cursor) | 📈 +489 | ⭐ 489 | Swift | 这是一个自动化与效率工具项目，关注该方向的工程实践。 | 2026-12-13 |
+| 13 | [d3xvn/pawn](https://github.com/d3xvn/pawn) | 📈 +378 | ⭐ 378 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-13 |
+| 14 | [DicSeek/gemlatch](https://github.com/DicSeek/gemlatch) | 📈 +354 | ⭐ 354 | Rust | 这是一个搜索与工具接入项目，用于把 MCP/OpenAPI 能力快速转成… | 2026-12-13 |
+| 15 | [sao-coding/locus](https://github.com/sao-coding/locus) | 📈 +304 | ⭐ 304 | Rust | 这是一个搜索与工具接入项目，关注该方向的工程实践。 | 2026-12-13 |
+| 16 | [piomin/ai-software-factory](https://github.com/piomin/ai-software-factory) | 📈 +304 | ⭐ 304 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-12 |
+| 17 | [phil-haderer/pxc](https://github.com/phil-haderer/pxc) | 📈 +295 | ⭐ 295 | Python | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-13 |
+| 18 | [sunsky007007-tech/sky-memo](https://github.com/sunsky007007-tech/sky-memo) | 📈 +274 | ⭐ 274 | C | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-13 |
+| 19 | [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) | 📈 +273 | ⭐ 273 | COBOL | 这是一个AI 项目，关注该方向的工程实践。 | 2026-12-13 |
+| 20 | [7wdn/7paws](https://github.com/7wdn/7paws) | 📈 +260 | ⭐ 260 | Rust | 这是一个搜索与工具接入项目，用于把 MCP/OpenAPI 能力快速转成… | 2026-12-13 |
 
 ## Project Details
 
 <details>
-<summary><strong>1. opensetlabs/openset-llm</strong> · 📈 +2946 · ⭐ 2946 · Python</summary>
+<summary><strong>1. opensetlabs/openset-llm</strong> · 📈 +2980 · ⭐ 2980 · Python</summary>
 
 - **Repository**: https://github.com/opensetlabs/openset-llm
 - **Owner**: `opensetlabs`
 - **Created**: `2026-11-13`
-- **Updated**: `2026-12-12`
+- **Updated**: `2026-12-13`
 - **Topics**: 人工智能 / avx512 / cpu-inference / edge-ai / gguf / inference-engine
 - **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
 - **适用场景**: 适合关注 AI 新项目、产品形态和工程实现思路
@@ -90,12 +90,12 @@
 </details>
 
 <details>
-<summary><strong>2. mrnote-ai/MRNote</strong> · 📈 +2351 · ⭐ 2351 · TypeScript</summary>
+<summary><strong>2. mrnote-ai/MRNote</strong> · 📈 +2657 · ⭐ 2657 · TypeScript</summary>
 
 - **Repository**: https://github.com/mrnote-ai/MRNote
 - **Owner**: `mrnote-ai`
 - **Created**: `2026-12-02`
-- **Updated**: `2026-12-12`
+- **Updated**: `2026-12-13`
 - **Topics**: 人工智能 / app / crdt / docx / editor / electron
 - **项目简介**: 这是一个搜索与工具接入项目，关注该方向的工程实践。
 - **适用场景**: 适合做搜索增强、知识接入和工具编排
@@ -103,12 +103,12 @@
 </details>
 
 <details>
-<summary><strong>3. haziqahmedqasmi/PeakCut</strong> · 📈 +2310 · ⭐ 2310 · Python</summary>
+<summary><strong>3. haziqahmedqasmi/PeakCut</strong> · 📈 +2317 · ⭐ 2317 · Python</summary>
 
 - **Repository**: https://github.com/haziqahmedqasmi/PeakCut
 - **Owner**: `haziqahmedqasmi`
 - **Created**: `2026-11-14`
-- **Updated**: `2026-12-12`
+- **Updated**: `2026-12-13`
 - **Topics**: 人工智能 / ai-video / captions / clipping / content-creation / fastapi
 - **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
 - **适用场景**: 适合做自动化流程、命令行工具和研发提效
@@ -116,12 +116,12 @@
 </details>
 
 <details>
-<summary><strong>4. erkamyaman/sleepytoken</strong> · 📈 +1023 · ⭐ 1023 · Rust</summary>
+<summary><strong>4. erkamyaman/sleepytoken</strong> · 📈 +1146 · ⭐ 1146 · Rust</summary>
 
 - **Repository**: https://github.com/erkamyaman/sleepytoken
 - **Owner**: `erkamyaman`
 - **Created**: `2026-12-08`
-- **Updated**: `2026-12-12`
+- **Updated**: `2026-12-13`
 - **Topics**: 人工智能 / AI 智能体 / 自动化 / Claude Code / 命令行 / codex
 - **项目简介**: 这是一个智能体项目，关注该方向的工程实践。
 - **适用场景**: 适合做 AI 智能体、自动执行和多 Agent 协作
@@ -129,12 +129,12 @@
 </details>
 
 <details>
-<summary><strong>5. aporiafox/AI-Xue</strong> · 📈 +862 · ⭐ 862 · Typst</summary>
+<summary><strong>5. aporiafox/AI-Xue</strong> · 📈 +900 · ⭐ 900 · Typst</summary>
 
 - **Repository**: https://github.com/aporiafox/AI-Xue
 - **Owner**: `aporiafox`
 - **Created**: `2026-12-04`
-- **Updated**: `2026-12-12`
+- **Updated**: `2026-12-13`
 - **Topics**: 人工智能 / chinese / education / high-school / 大语言模型 / textbook
 - **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
 - **适用场景**: 适合关注 AI 新项目、产品形态和工程实现思路
@@ -142,12 +142,12 @@
 </details>
 
 <details>
-<summary><strong>6. DominikScholz/walzer</strong> · 📈 +741 · ⭐ 741 · TypeScript</summary>
+<summary><strong>6. DominikScholz/walzer</strong> · 📈 +772 · ⭐ 772 · TypeScript</summary>
 
 - **Repository**: https://github.com/DominikScholz/walzer
 - **Owner**: `DominikScholz`
 - **Created**: `2026-12-07`
-- **Updated**: `2026-12-12`
+- **Updated**: `2026-12-13`
 - **Topics**: 人工智能 / audio / game-audio / live-coding / music / rust
 - **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
 - **适用场景**: 适合关注 AI 新项目、产品形态和工程实现思路
@@ -168,12 +168,12 @@
 </details>
 
 <details>
-<summary><strong>8. Taocrypt/MicMask</strong> · 📈 +650 · ⭐ 650 · Kotlin</summary>
+<summary><strong>8. Taocrypt/MicMask</strong> · 📈 +692 · ⭐ 692 · Kotlin</summary>
 
 - **Repository**: https://github.com/Taocrypt/MicMask
 - **Owner**: `Taocrypt`
 - **Created**: `2026-11-19`
-- **Updated**: `2026-12-12`
+- **Updated**: `2026-12-13`
 - **Topics**: 人工智能 / android / jetpack-compose / kotlin / no-root / onnxruntime
 - **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
 - **适用场景**: 适合关注 AI 新项目、产品形态和工程实现思路
@@ -181,12 +181,12 @@
 </details>
 
 <details>
-<summary><strong>9. wzc520pyfm/open-intelligent-ui</strong> · 📈 +644 · ⭐ 644 · TypeScript</summary>
+<summary><strong>9. wzc520pyfm/open-intelligent-ui</strong> · 📈 +652 · ⭐ 652 · TypeScript</summary>
 
 - **Repository**: https://github.com/wzc520pyfm/open-intelligent-ui
 - **Owner**: `wzc520pyfm`
 - **Created**: `2026-11-22`
-- **Updated**: `2026-12-12`
+- **Updated**: `2026-12-13`
 - **Topics**: ag-ui / 智能体 / 人工智能 / designmd / 生成式 AI / genui
 - **项目简介**: 这是一个智能体项目，关注该方向的工程实践。
 - **适用场景**: 适合做 AI 智能体、自动执行和多 Agent 协作
@@ -194,38 +194,12 @@
 </details>
 
 <details>
-<summary><strong>10. google-deepmind/robotics-antigravity-plugin</strong> · 📈 +562 · ⭐ 562 · Python</summary>
-
-- **Repository**: https://github.com/google-deepmind/robotics-antigravity-plugin
-- **Owner**: `google-deepmind`
-- **Created**: `2026-11-16`
-- **Updated**: `2026-12-12`
-- **Topics**: 人工智能 / antigravity / gemini / mujoco / robotics
-- **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
-- **适用场景**: 适合做 AI 智能体、自动执行和多 Agent 协作
-
-</details>
-
-<details>
-<summary><strong>11. genalyu/office-cursor</strong> · 📈 +486 · ⭐ 486 · Swift</summary>
-
-- **Repository**: https://github.com/genalyu/office-cursor
-- **Owner**: `genalyu`
-- **Created**: `2026-11-21`
-- **Updated**: `2026-12-12`
-- **Topics**: 人工智能 / docx / macOS / microsoft-word / powerpoint / pptx
-- **项目简介**: 这是一个自动化与效率工具项目，关注该方向的工程实践。
-- **适用场景**: 适合做自动化流程、命令行工具和研发提效
-
-</details>
-
-<details>
-<summary><strong>12. sherwinvishesh/Intelligent-Model-Router</strong> · 📈 +445 · ⭐ 445 · Python</summary>
+<summary><strong>10. sherwinvishesh/Intelligent-Model-Router</strong> · 📈 +611 · ⭐ 611 · Python</summary>
 
 - **Repository**: https://github.com/sherwinvishesh/Intelligent-Model-Router
 - **Owner**: `sherwinvishesh`
 - **Created**: `2026-11-25`
-- **Updated**: `2026-12-12`
+- **Updated**: `2026-12-13`
 - **Topics**: 人工智能 / AI 智能体 / anthropic / Claude / Claude Code / cost-optimization
 - **项目简介**: 这是一个智能体项目，关注该方向的工程实践。
 - **适用场景**: 适合做 AI 智能体、自动执行和多 Agent 协作
@@ -233,12 +207,38 @@
 </details>
 
 <details>
-<summary><strong>13. d3xvn/pawn</strong> · 📈 +366 · ⭐ 366 · Python</summary>
+<summary><strong>11. google-deepmind/robotics-antigravity-plugin</strong> · 📈 +566 · ⭐ 566 · Python</summary>
+
+- **Repository**: https://github.com/google-deepmind/robotics-antigravity-plugin
+- **Owner**: `google-deepmind`
+- **Created**: `2026-11-16`
+- **Updated**: `2026-12-13`
+- **Topics**: 人工智能 / antigravity / gemini / mujoco / robotics
+- **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
+- **适用场景**: 适合做 AI 智能体、自动执行和多 Agent 协作
+
+</details>
+
+<details>
+<summary><strong>12. genalyu/office-cursor</strong> · 📈 +489 · ⭐ 489 · Swift</summary>
+
+- **Repository**: https://github.com/genalyu/office-cursor
+- **Owner**: `genalyu`
+- **Created**: `2026-11-21`
+- **Updated**: `2026-12-13`
+- **Topics**: 人工智能 / docx / macOS / microsoft-word / powerpoint / pptx
+- **项目简介**: 这是一个自动化与效率工具项目，关注该方向的工程实践。
+- **适用场景**: 适合做自动化流程、命令行工具和研发提效
+
+</details>
+
+<details>
+<summary><strong>13. d3xvn/pawn</strong> · 📈 +378 · ⭐ 378 · Python</summary>
 
 - **Repository**: https://github.com/d3xvn/pawn
 - **Owner**: `d3xvn`
 - **Created**: `2026-12-06`
-- **Updated**: `2026-12-12`
+- **Updated**: `2026-12-13`
 - **Topics**: 人工智能 / chess / chess-engine / 大语言模型 / transformers
 - **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
 - **适用场景**: 适合做搜索增强、知识接入和工具编排
@@ -246,12 +246,12 @@
 </details>
 
 <details>
-<summary><strong>14. DicSeek/gemlatch</strong> · 📈 +314 · ⭐ 314 · Rust</summary>
+<summary><strong>14. DicSeek/gemlatch</strong> · 📈 +354 · ⭐ 354 · Rust</summary>
 
 - **Repository**: https://github.com/DicSeek/gemlatch
 - **Owner**: `DicSeek`
 - **Created**: `2026-11-30`
-- **Updated**: `2026-12-12`
+- **Updated**: `2026-12-13`
 - **Topics**: 人工智能 / ai-coding / antigravity / Claude Code / cloudflare-tunnel / 编程智能体
 - **项目简介**: 这是一个搜索与工具接入项目，用于把 MCP/OpenAPI 能力快速转成命令行工具。
 - **适用场景**: 适合做 AI 智能体、自动执行和多 Agent 协作
@@ -259,7 +259,20 @@
 </details>
 
 <details>
-<summary><strong>15. piomin/ai-software-factory</strong> · 📈 +303 · ⭐ 303 · Python</summary>
+<summary><strong>15. sao-coding/locus</strong> · 📈 +304 · ⭐ 304 · Rust</summary>
+
+- **Repository**: https://github.com/sao-coding/locus
+- **Owner**: `sao-coding`
+- **Created**: `2026-11-17`
+- **Updated**: `2026-12-13`
+- **Topics**: 人工智能 / database / database-client / database-management / gpui / mariadb
+- **项目简介**: 这是一个搜索与工具接入项目，关注该方向的工程实践。
+- **适用场景**: 适合做搜索增强、知识接入和工具编排
+
+</details>
+
+<details>
+<summary><strong>16. piomin/ai-software-factory</strong> · 📈 +304 · ⭐ 304 · Python</summary>
 
 - **Repository**: https://github.com/piomin/ai-software-factory
 - **Owner**: `piomin`
@@ -272,25 +285,12 @@
 </details>
 
 <details>
-<summary><strong>16. sao-coding/locus</strong> · 📈 +300 · ⭐ 300 · Rust</summary>
-
-- **Repository**: https://github.com/sao-coding/locus
-- **Owner**: `sao-coding`
-- **Created**: `2026-11-17`
-- **Updated**: `2026-12-12`
-- **Topics**: 人工智能 / database / database-client / database-management / gpui / mariadb
-- **项目简介**: 这是一个搜索与工具接入项目，关注该方向的工程实践。
-- **适用场景**: 适合做搜索增强、知识接入和工具编排
-
-</details>
-
-<details>
-<summary><strong>17. phil-haderer/pxc</strong> · 📈 +290 · ⭐ 290 · Python</summary>
+<summary><strong>17. phil-haderer/pxc</strong> · 📈 +295 · ⭐ 295 · Python</summary>
 
 - **Repository**: https://github.com/phil-haderer/pxc
 - **Owner**: `phil-haderer`
 - **Created**: `2026-11-17`
-- **Updated**: `2026-12-12`
+- **Updated**: `2026-12-13`
 - **Topics**: 人工智能 / ai-art / comfyui / flux / 生成式 AI / image-editing
 - **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
 - **适用场景**: 适合关注 AI 新项目、产品形态和工程实现思路
@@ -298,25 +298,12 @@
 </details>
 
 <details>
-<summary><strong>18. pihedy/laravel-cobol</strong> · 📈 +272 · ⭐ 272 · COBOL</summary>
-
-- **Repository**: https://github.com/pihedy/laravel-cobol
-- **Owner**: `pihedy`
-- **Created**: `2026-12-02`
-- **Updated**: `2026-12-11`
-- **Topics**: 人工智能 / ai-first / benchmark / cobol / framework / gnucobol
-- **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
-- **适用场景**: 适合关注 AI 新项目、产品形态和工程实现思路
-
-</details>
-
-<details>
-<summary><strong>19. sunsky007007-tech/sky-memo</strong> · 📈 +261 · ⭐ 261 · C</summary>
+<summary><strong>18. sunsky007007-tech/sky-memo</strong> · 📈 +274 · ⭐ 274 · C</summary>
 
 - **Repository**: https://github.com/sunsky007007-tech/sky-memo
 - **Owner**: `sunsky007007-tech`
 - **Created**: `2026-11-17`
-- **Updated**: `2026-12-12`
+- **Updated**: `2026-12-13`
 - **Topics**: 人工智能 / esp32 / esp32-s3 / voicenote
 - **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
 - **适用场景**: 适合关注 AI 新项目、产品形态和工程实现思路
@@ -324,12 +311,25 @@
 </details>
 
 <details>
-<summary><strong>20. 7wdn/7paws</strong> · 📈 +258 · ⭐ 258 · Rust</summary>
+<summary><strong>19. pihedy/laravel-cobol</strong> · 📈 +273 · ⭐ 273 · COBOL</summary>
+
+- **Repository**: https://github.com/pihedy/laravel-cobol
+- **Owner**: `pihedy`
+- **Created**: `2026-12-02`
+- **Updated**: `2026-12-13`
+- **Topics**: 人工智能 / ai-first / benchmark / cobol / framework / gnucobol
+- **项目简介**: 这是一个AI 项目，关注该方向的工程实践。
+- **适用场景**: 适合关注 AI 新项目、产品形态和工程实现思路
+
+</details>
+
+<details>
+<summary><strong>20. 7wdn/7paws</strong> · 📈 +260 · ⭐ 260 · Rust</summary>
 
 - **Repository**: https://github.com/7wdn/7paws
 - **Owner**: `7wdn`
 - **Created**: `2026-11-22`
-- **Updated**: `2026-12-12`
+- **Updated**: `2026-12-13`
 - **Topics**: 人工智能 / cat / customization / desktop-pet / macOS / MCP
 - **项目简介**: 这是一个搜索与工具接入项目，用于把 MCP/OpenAPI 能力快速转成命令行工具。
 - **适用场景**: 适合做搜索增强、知识接入和工具编排
