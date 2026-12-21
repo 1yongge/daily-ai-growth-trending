@@ -1,8 +1,8 @@
 {
-  "fetched_at_utc": "2026-12-20T06:00:40.021466+00:00",
-  "fetched_at_shanghai": "2026-12-20 14:00:40 UTC+8",
-  "query": "topic:ai archived:false is:public created:>=2026-11-20 stars:>10",
-  "total_count": 336,
+  "fetched_at_utc": "2026-12-21T07:02:49.443446+00:00",
+  "fetched_at_shanghai": "2026-12-21 15:02:49 UTC+8",
+  "query": "topic:ai archived:false is:public created:>=2026-11-21 stars:>10",
+  "total_count": 342,
   "top_n": 20,
   "items": [
     {
@@ -10,11 +10,11 @@
       "html_url": "https://github.com/mrnote-ai/MRNote",
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "language": "TypeScript",
-      "stargazers_count": 3762,
+      "stargazers_count": 3895,
       "forks_count": 269,
       "open_issues_count": 0,
       "created_at": "2026-12-02T12:46:30Z",
-      "updated_at": "2026-12-20T05:58:46Z",
+      "updated_at": "2026-12-21T06:59:15Z",
       "topics": [
         "ai",
         "app",
@@ -38,18 +38,18 @@
         "xlsx"
       ],
       "owner": "mrnote-ai",
-      "growth": 3762
+      "growth": 3895
     },
     {
       "full_name": "erkamyaman/sleepytoken",
       "html_url": "https://github.com/erkamyaman/sleepytoken",
       "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
       "language": "Rust",
-      "stargazers_count": 2283,
-      "forks_count": 217,
-      "open_issues_count": 35,
+      "stargazers_count": 2372,
+      "forks_count": 222,
+      "open_issues_count": 47,
       "created_at": "2026-12-08T11:07:44Z",
-      "updated_at": "2026-12-20T05:52:31Z",
+      "updated_at": "2026-12-21T06:55:18Z",
       "topics": [
         "ai",
         "ai-agents",
@@ -67,18 +67,18 @@
         "tokens"
       ],
       "owner": "erkamyaman",
-      "growth": 2283
+      "growth": 2372
     },
     {
       "full_name": "Gradiated/grad",
       "html_url": "https://github.com/Gradiated/grad",
       "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
       "language": "Python",
-      "stargazers_count": 1514,
-      "forks_count": 88,
-      "open_issues_count": 37,
+      "stargazers_count": 1546,
+      "forks_count": 91,
+      "open_issues_count": 39,
       "created_at": "2026-11-26T23:13:51Z",
-      "updated_at": "2026-12-20T05:07:13Z",
+      "updated_at": "2026-12-21T06:45:58Z",
       "topics": [
         "ai",
         "fine-tuning",
@@ -90,18 +90,18 @@
         "training"
       ],
       "owner": "Gradiated",
-      "growth": 1514
+      "growth": 1546
     },
     {
       "full_name": "sherwinvishesh/Intelligent-Model-Router",
       "html_url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
       "description": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
       "language": "Python",
-      "stargazers_count": 1075,
-      "forks_count": 158,
+      "stargazers_count": 1110,
+      "forks_count": 157,
       "open_issues_count": 3,
       "created_at": "2026-11-25T20:49:21Z",
-      "updated_at": "2026-12-20T05:58:41Z",
+      "updated_at": "2026-12-21T06:38:28Z",
       "topics": [
         "ai",
         "ai-agents",
@@ -120,40 +120,18 @@
         "python"
       ],
       "owner": "sherwinvishesh",
-      "growth": 1075
-    },
-    {
-      "full_name": "aporiafox/AI-Xue",
-      "html_url": "https://github.com/aporiafox/AI-Xue",
-      "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-      "language": "Typst",
-      "stargazers_count": 966,
-      "forks_count": 118,
-      "open_issues_count": 1,
-      "created_at": "2026-12-04T04:57:01Z",
-      "updated_at": "2026-12-20T05:02:21Z",
-      "topics": [
-        "ai",
-        "chinese",
-        "education",
-        "high-school",
-        "llm",
-        "textbook",
-        "typst"
-      ],
-      "owner": "aporiafox",
-      "growth": 966
+      "growth": 1110
     },
     {
       "full_name": "DominikScholz/walzer",
       "html_url": "https://github.com/DominikScholz/walzer",
       "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
       "language": "TypeScript",
-      "stargazers_count": 965,
-      "forks_count": 81,
+      "stargazers_count": 983,
+      "forks_count": 83,
       "open_issues_count": 12,
       "created_at": "2026-12-07T22:52:50Z",
-      "updated_at": "2026-12-20T04:16:33Z",
+      "updated_at": "2026-12-21T07:02:13Z",
       "topics": [
         "ai",
         "audio",
@@ -166,18 +144,40 @@
         "web-audio"
       ],
       "owner": "DominikScholz",
-      "growth": 965
+      "growth": 983
+    },
+    {
+      "full_name": "aporiafox/AI-Xue",
+      "html_url": "https://github.com/aporiafox/AI-Xue",
+      "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+      "language": "Typst",
+      "stargazers_count": 978,
+      "forks_count": 120,
+      "open_issues_count": 1,
+      "created_at": "2026-12-04T04:57:01Z",
+      "updated_at": "2026-12-21T07:02:26Z",
+      "topics": [
+        "ai",
+        "chinese",
+        "education",
+        "high-school",
+        "llm",
+        "textbook",
+        "typst"
+      ],
+      "owner": "aporiafox",
+      "growth": 978
     },
     {
       "full_name": "xuliang2024/lowb",
       "html_url": "https://github.com/xuliang2024/lowb",
       "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
       "language": "TypeScript",
-      "stargazers_count": 756,
-      "forks_count": 90,
-      "open_issues_count": 2,
+      "stargazers_count": 874,
+      "forks_count": 103,
+      "open_issues_count": 0,
       "created_at": "2026-12-16T14:46:24Z",
-      "updated_at": "2026-12-20T05:54:17Z",
+      "updated_at": "2026-12-21T04:31:58Z",
       "topics": [
         "ai",
         "ai-agent",
@@ -201,18 +201,18 @@
         "vite"
       ],
       "owner": "xuliang2024",
-      "growth": 756
+      "growth": 874
     },
     {
       "full_name": "wzc520pyfm/open-intelligent-ui",
       "html_url": "https://github.com/wzc520pyfm/open-intelligent-ui",
       "description": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
       "language": "TypeScript",
-      "stargazers_count": 753,
+      "stargazers_count": 764,
       "forks_count": 0,
       "open_issues_count": 0,
       "created_at": "2026-11-22T06:22:10Z",
-      "updated_at": "2026-12-20T05:45:40Z",
+      "updated_at": "2026-12-21T06:51:51Z",
       "topics": [
         "ag-ui",
         "agent",
@@ -226,18 +226,18 @@
         "vue"
       ],
       "owner": "wzc520pyfm",
-      "growth": 753
+      "growth": 764
     },
     {
       "full_name": "onuncapca1973/patchmind-free-api-for-blender",
       "html_url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
       "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
       "language": "Unknown",
-      "stargazers_count": 717,
+      "stargazers_count": 718,
       "forks_count": 8,
       "open_issues_count": 14,
       "created_at": "2026-12-07T11:16:52Z",
-      "updated_at": "2026-12-14T06:29:05Z",
+      "updated_at": "2026-12-20T23:46:25Z",
       "topics": [
         "3d-modeling",
         "3d-sculpting",
@@ -260,18 +260,51 @@
         "windows"
       ],
       "owner": "onuncapca1973",
-      "growth": 717
+      "growth": 718
+    },
+    {
+      "full_name": "getcheap-dev/get-cheap-ai",
+      "html_url": "https://github.com/getcheap-dev/get-cheap-ai",
+      "description": "AI中转站推荐｜API中转站测评排行榜",
+      "language": "Astro",
+      "stargazers_count": 618,
+      "forks_count": 38,
+      "open_issues_count": 0,
+      "created_at": "2026-12-14T20:02:52Z",
+      "updated_at": "2026-12-21T07:02:41Z",
+      "topics": [
+        "ai",
+        "ai-gateway",
+        "ai-relay",
+        "api-price-comparison",
+        "api-pricing",
+        "api-relay",
+        "benchmark",
+        "claude",
+        "claude-api",
+        "gemini",
+        "gemini-api",
+        "gpt",
+        "llm",
+        "llm-api",
+        "model-comparison",
+        "openai-api",
+        "ranking",
+        "zhongzhuan"
+      ],
+      "owner": "getcheap-dev",
+      "growth": 618
     },
     {
       "full_name": "genalyu/office-cursor",
       "html_url": "https://github.com/genalyu/office-cursor",
       "description": "Preview suggested PowerPoint and Word edits on macOS. Press Tab to accept.",
       "language": "Swift",
-      "stargazers_count": 529,
+      "stargazers_count": 531,
       "forks_count": 11,
       "open_issues_count": 0,
       "created_at": "2026-11-21T05:26:13Z",
-      "updated_at": "2026-12-19T10:21:02Z",
+      "updated_at": "2026-12-21T02:22:58Z",
       "topics": [
         "ai",
         "docx",
@@ -283,18 +316,18 @@
         "swift"
       ],
       "owner": "genalyu",
-      "growth": 529
+      "growth": 531
     },
     {
       "full_name": "DicSeek/gemlatch",
       "html_url": "https://github.com/DicSeek/gemlatch",
       "description": "Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary | 省80%-90%主力额度、等待0 Token、最多8路并行的 Gemini 网页端官方 MCP 网关",
       "language": "Rust",
-      "stargazers_count": 478,
-      "forks_count": 48,
-      "open_issues_count": 26,
+      "stargazers_count": 497,
+      "forks_count": 51,
+      "open_issues_count": 27,
       "created_at": "2026-11-30T11:27:43Z",
-      "updated_at": "2026-12-20T05:39:28Z",
+      "updated_at": "2026-12-21T06:18:27Z",
       "topics": [
         "ai",
         "ai-coding",
@@ -314,38 +347,18 @@
         "subagent"
       ],
       "owner": "DicSeek",
-      "growth": 478
-    },
-    {
-      "full_name": "d3xvn/pawn",
-      "html_url": "https://github.com/d3xvn/pawn",
-      "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-      "language": "Python",
-      "stargazers_count": 390,
-      "forks_count": 37,
-      "open_issues_count": 8,
-      "created_at": "2026-12-06T10:39:07Z",
-      "updated_at": "2026-12-19T10:27:54Z",
-      "topics": [
-        "ai",
-        "chess",
-        "chess-engine",
-        "llm",
-        "transformers"
-      ],
-      "owner": "d3xvn",
-      "growth": 390
+      "growth": 497
     },
     {
       "full_name": "MassLab-SII/WorldAAKit",
       "html_url": "https://github.com/MassLab-SII/WorldAAKit",
       "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
       "language": "Python",
-      "stargazers_count": 390,
+      "stargazers_count": 444,
       "forks_count": 18,
       "open_issues_count": 0,
       "created_at": "2026-12-08T05:36:00Z",
-      "updated_at": "2026-12-20T05:52:47Z",
+      "updated_at": "2026-12-21T06:57:25Z",
       "topics": [
         "ai",
         "benchmark",
@@ -358,18 +371,68 @@
         "world-model"
       ],
       "owner": "MassLab-SII",
-      "growth": 390
+      "growth": 444
+    },
+    {
+      "full_name": "d3xvn/pawn",
+      "html_url": "https://github.com/d3xvn/pawn",
+      "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+      "language": "Python",
+      "stargazers_count": 394,
+      "forks_count": 37,
+      "open_issues_count": 8,
+      "created_at": "2026-12-06T10:39:07Z",
+      "updated_at": "2026-12-21T04:13:30Z",
+      "topics": [
+        "ai",
+        "chess",
+        "chess-engine",
+        "llm",
+        "transformers"
+      ],
+      "owner": "d3xvn",
+      "growth": 394
+    },
+    {
+      "full_name": "vunokfertoas/ai-stocks",
+      "html_url": "https://github.com/vunokfertoas/ai-stocks",
+      "description": "ai stocks ranker: open-source Python CLI scoring NVIDIA, AMD, Broadcom, Microsoft, Meta and other AI names on growth, momentum and valuation with explainable factor scores from a bundled snapshot CSV.",
+      "language": "Python",
+      "stargazers_count": 394,
+      "forks_count": 10,
+      "open_issues_count": 1,
+      "created_at": "2026-12-18T20:08:34Z",
+      "updated_at": "2026-12-20T17:46:43Z",
+      "topics": [
+        "ai",
+        "ai-stocks",
+        "cli",
+        "dow-jones",
+        "fintech",
+        "hang-seng-index",
+        "investing",
+        "nasdaq",
+        "python",
+        "s-p-500",
+        "stock-analysis",
+        "stock-market",
+        "stocks",
+        "trading",
+        "us-stocks"
+      ],
+      "owner": "vunokfertoas",
+      "growth": 394
     },
     {
       "full_name": "ArtificialAnalysis/Tokedex",
       "html_url": "https://github.com/ArtificialAnalysis/Tokedex",
       "description": "Open-source LLM gateway and router. Use any model in Claude Code, Codex or your custom agent, routed on Artificial Analysis benchmarks. Self-hosted, with observability, budgets and failover.",
       "language": "TypeScript",
-      "stargazers_count": 294,
-      "forks_count": 13,
+      "stargazers_count": 308,
+      "forks_count": 14,
       "open_issues_count": 2,
       "created_at": "2026-12-02T20:50:23Z",
-      "updated_at": "2026-12-19T23:00:35Z",
+      "updated_at": "2026-12-21T05:55:47Z",
       "topics": [
         "ai",
         "ai-gateway",
@@ -386,18 +449,18 @@
         "routing"
       ],
       "owner": "ArtificialAnalysis",
-      "growth": 294
+      "growth": 308
     },
     {
       "full_name": "banbanzhige/zeqi",
       "html_url": "https://github.com/banbanzhige/zeqi",
       "description": "择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/央国企/外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈薪选 Offer。",
       "language": "Java",
-      "stargazers_count": 281,
-      "forks_count": 48,
-      "open_issues_count": 8,
+      "stargazers_count": 285,
+      "forks_count": 49,
+      "open_issues_count": 10,
       "created_at": "2026-11-30T14:04:57Z",
-      "updated_at": "2026-12-20T03:59:09Z",
+      "updated_at": "2026-12-21T07:02:24Z",
       "topics": [
         "51job",
         "ai",
@@ -415,7 +478,57 @@
         "zhilian"
       ],
       "owner": "banbanzhige",
-      "growth": 281
+      "growth": 285
+    },
+    {
+      "full_name": "gmidave/ai-motion-studio",
+      "html_url": "https://github.com/gmidave/ai-motion-studio",
+      "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+      "language": "Shell",
+      "stargazers_count": 279,
+      "forks_count": 36,
+      "open_issues_count": 0,
+      "created_at": "2026-12-17T21:32:42Z",
+      "updated_at": "2026-12-21T07:02:32Z",
+      "topics": [
+        "ai",
+        "coding-agents",
+        "manim",
+        "motion-graphics",
+        "remotion",
+        "threejs",
+        "video-editing"
+      ],
+      "owner": "gmidave",
+      "growth": 279
+    },
+    {
+      "full_name": "7wdn/7paws",
+      "html_url": "https://github.com/7wdn/7paws",
+      "description": "Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。",
+      "language": "Rust",
+      "stargazers_count": 278,
+      "forks_count": 44,
+      "open_issues_count": 17,
+      "created_at": "2026-11-22T15:40:42Z",
+      "updated_at": "2026-12-21T02:44:47Z",
+      "topics": [
+        "ai",
+        "cat",
+        "customization",
+        "desktop-pet",
+        "macos",
+        "mcp",
+        "rust",
+        "tauri",
+        "threejs",
+        "typescript",
+        "vite",
+        "webgl",
+        "windows"
+      ],
+      "owner": "7wdn",
+      "growth": 278
     },
     {
       "full_name": "pihedy/laravel-cobol",
@@ -449,43 +562,42 @@
       "growth": 277
     },
     {
-      "full_name": "7wdn/7paws",
-      "html_url": "https://github.com/7wdn/7paws",
-      "description": "Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。",
+      "full_name": "Michaelzhao9/cms-harness",
+      "html_url": "https://github.com/Michaelzhao9/cms-harness",
+      "description": "A whole app environment in one Rust binary, built to be run by AI: say what you need, it builds the pages, back end and data as drafts, and you publish. 一个让 AI 来搭、由人发布的应用环境。",
       "language": "Rust",
-      "stargazers_count": 276,
-      "forks_count": 44,
-      "open_issues_count": 17,
-      "created_at": "2026-11-22T15:40:42Z",
-      "updated_at": "2026-12-19T11:50:39Z",
+      "stargazers_count": 271,
+      "forks_count": 34,
+      "open_issues_count": 0,
+      "created_at": "2026-11-24T19:40:17Z",
+      "updated_at": "2026-12-21T06:16:25Z",
       "topics": [
         "ai",
-        "cat",
-        "customization",
-        "desktop-pet",
-        "macos",
+        "ai-agents",
+        "app-builder",
+        "backend-as-a-service",
+        "cms",
+        "headless-cms",
+        "llm",
         "mcp",
+        "mcp-server",
         "rust",
-        "tauri",
-        "threejs",
-        "typescript",
-        "vite",
-        "webgl",
-        "windows"
+        "self-hosted",
+        "sqlite"
       ],
-      "owner": "7wdn",
-      "growth": 276
+      "owner": "Michaelzhao9",
+      "growth": 271
     },
     {
       "full_name": "Horace-Maxwell/factpack",
       "html_url": "https://github.com/Horace-Maxwell/factpack",
       "description": "📰 Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked brief with links to your chat. Self-hosted, <$1/day. | 个人每日新闻简报助手",
       "language": "Python",
-      "stargazers_count": 252,
+      "stargazers_count": 266,
       "forks_count": 30,
       "open_issues_count": 0,
       "created_at": "2026-11-30T23:48:27Z",
-      "updated_at": "2026-12-20T04:51:30Z",
+      "updated_at": "2026-12-21T06:43:49Z",
       "topics": [
         "agent-skills",
         "ai",
@@ -509,45 +621,18 @@
         "whatsapp-bot"
       ],
       "owner": "Horace-Maxwell",
-      "growth": 252
-    },
-    {
-      "full_name": "Michaelzhao9/cms-harness",
-      "html_url": "https://github.com/Michaelzhao9/cms-harness",
-      "description": "A whole app environment in one Rust binary, built to be run by AI: say what you need, it builds the pages, back end and data as drafts, and you publish. 一个让 AI 来搭、由人发布的应用环境。",
-      "language": "Rust",
-      "stargazers_count": 249,
-      "forks_count": 33,
-      "open_issues_count": 0,
-      "created_at": "2026-11-24T19:40:17Z",
-      "updated_at": "2026-12-20T05:54:55Z",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "app-builder",
-        "backend-as-a-service",
-        "cms",
-        "headless-cms",
-        "llm",
-        "mcp",
-        "mcp-server",
-        "rust",
-        "self-hosted",
-        "sqlite"
-      ],
-      "owner": "Michaelzhao9",
-      "growth": 249
+      "growth": 266
     },
     {
       "full_name": "MANMAY01-bug/local-llm-chat-ui",
       "html_url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
       "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
       "language": "CMake",
-      "stargazers_count": 225,
+      "stargazers_count": 226,
       "forks_count": 51,
       "open_issues_count": 0,
       "created_at": "2026-12-11T19:20:08Z",
-      "updated_at": "2026-12-16T19:05:11Z",
+      "updated_at": "2026-12-20T19:58:46Z",
       "topics": [
         "ai",
         "artificial-intelligence",
@@ -571,7 +656,42 @@
         "portable-ai"
       ],
       "owner": "MANMAY01-bug",
-      "growth": 225
+      "growth": 226
+    },
+    {
+      "full_name": "BarrierPupa58/Upscayl",
+      "html_url": "https://github.com/BarrierPupa58/Upscayl",
+      "description": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and no uploads. Installer and portable build.",
+      "language": "Unknown",
+      "stargazers_count": 199,
+      "forks_count": 150,
+      "open_issues_count": 0,
+      "created_at": "2026-12-02T21:56:29Z",
+      "updated_at": "2026-12-20T22:25:59Z",
+      "topics": [
+        "agpl",
+        "ai",
+        "ai-art",
+        "batch-processing",
+        "desktop-app",
+        "esrgan",
+        "free",
+        "gpu",
+        "image-enhancement",
+        "image-upscaling",
+        "no-watermark",
+        "offline",
+        "photo-editing",
+        "photo-upscale",
+        "portable",
+        "real-esrgan",
+        "super-resolution",
+        "upscaler",
+        "vulkan",
+        "windows"
+      ],
+      "owner": "BarrierPupa58",
+      "growth": 199
     },
     {
       "full_name": "bharinosha/best-ai-stocks",
@@ -609,60 +729,28 @@
       "growth": 199
     },
     {
-      "full_name": "BarrierPupa58/Upscayl",
-      "html_url": "https://github.com/BarrierPupa58/Upscayl",
-      "description": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and no uploads. Installer and portable build.",
-      "language": "Unknown",
-      "stargazers_count": 198,
-      "forks_count": 150,
-      "open_issues_count": 0,
-      "created_at": "2026-12-02T21:56:29Z",
-      "updated_at": "2026-12-16T12:25:39Z",
-      "topics": [
-        "agpl",
-        "ai",
-        "ai-art",
-        "batch-processing",
-        "desktop-app",
-        "esrgan",
-        "free",
-        "gpu",
-        "image-enhancement",
-        "image-upscaling",
-        "no-watermark",
-        "offline",
-        "photo-editing",
-        "photo-upscale",
-        "portable",
-        "real-esrgan",
-        "super-resolution",
-        "upscaler",
-        "vulkan",
-        "windows"
-      ],
-      "owner": "BarrierPupa58",
-      "growth": 198
-    },
-    {
-      "full_name": "gmidave/ai-motion-studio",
-      "html_url": "https://github.com/gmidave/ai-motion-studio",
-      "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
-      "language": "Shell",
+      "full_name": "ftooling/fcode",
+      "html_url": "https://github.com/ftooling/fcode",
+      "description": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+      "language": "Rust",
       "stargazers_count": 197,
-      "forks_count": 22,
+      "forks_count": 4,
       "open_issues_count": 0,
-      "created_at": "2026-12-17T21:32:42Z",
-      "updated_at": "2026-12-20T05:06:18Z",
+      "created_at": "2026-12-17T20:32:54Z",
+      "updated_at": "2026-12-21T06:50:40Z",
       "topics": [
+        "acp",
         "ai",
-        "coding-agents",
-        "manim",
-        "motion-graphics",
-        "remotion",
-        "threejs",
-        "video-editing"
+        "coding-agent",
+        "desktop",
+        "mcp",
+        "ratatui",
+        "rust",
+        "swarm",
+        "tauri",
+        "tui"
       ],
-      "owner": "gmidave",
+      "owner": "ftooling",
       "growth": 197
     },
     {
@@ -701,29 +789,27 @@
       "growth": 196
     },
     {
-      "full_name": "ftooling/fcode",
-      "html_url": "https://github.com/ftooling/fcode",
-      "description": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
-      "language": "Rust",
-      "stargazers_count": 184,
-      "forks_count": 2,
-      "open_issues_count": 1,
-      "created_at": "2026-12-17T20:32:54Z",
-      "updated_at": "2026-12-20T05:20:49Z",
+      "full_name": "loootai/looot",
+      "html_url": "https://github.com/loootai/looot",
+      "description": "The #1 router for tools. 4,500+ APIs. Start with $2 free.",
+      "language": "TypeScript",
+      "stargazers_count": 175,
+      "forks_count": 17,
+      "open_issues_count": 0,
+      "created_at": "2026-12-08T14:23:27Z",
+      "updated_at": "2026-12-21T05:30:14Z",
       "topics": [
-        "acp",
+        "agent-wallet",
         "ai",
-        "coding-agent",
-        "desktop",
-        "mcp",
-        "ratatui",
-        "rust",
-        "swarm",
-        "tauri",
-        "tui"
+        "ai-agents",
+        "api-gateway",
+        "connectors",
+        "developer-tools",
+        "model-context-protocol",
+        "typescript"
       ],
-      "owner": "ftooling",
-      "growth": 184
+      "owner": "loootai",
+      "growth": 175
     },
     {
       "full_name": "Onyxoacolander/ai-image-upscaler",
@@ -811,29 +897,6 @@
       "growth": 163
     },
     {
-      "full_name": "loootai/looot",
-      "html_url": "https://github.com/loootai/looot",
-      "description": "The #1 router for tools. 4,500+ APIs. Start with $2 free.",
-      "language": "TypeScript",
-      "stargazers_count": 163,
-      "forks_count": 17,
-      "open_issues_count": 0,
-      "created_at": "2026-12-08T14:23:27Z",
-      "updated_at": "2026-12-20T05:32:34Z",
-      "topics": [
-        "agent-wallet",
-        "ai",
-        "ai-agents",
-        "api-gateway",
-        "connectors",
-        "developer-tools",
-        "model-context-protocol",
-        "typescript"
-      ],
-      "owner": "loootai",
-      "growth": 163
-    },
-    {
       "full_name": "SenpaiSpide664/ai-visual-prompt-cookbook",
       "html_url": "https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook",
       "description": "AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation",
@@ -873,11 +936,11 @@
       "html_url": "https://github.com/imdodd/AIStock4A",
       "description": "为A股中普通股民散户提供的一个基于AI分析的量化分析工具，降低散户的理论学习门槛，内置温斯坦阶段理论，一目了然看懂当前大盘以及板块处于筑底、上升、滞涨还是下跌阶段，散户可以根据所处阶段进行合理的仓位管理，减少满仓杀跌的情况发生。 相对于其他AI股市分析软件，AIStock4A，最大的优点就是把筛选合适阶段的股票这件事做到了极致，你不需要懂各种战法，只需要知道行情是靠量推动的，股市有周期这些基础理论就行。AIStock4A，会为你提供当前可关注的板块以及可关注的个股清单，同时提供个股跟踪机制，你可以结合这些信息较快完成对股票的理解。 最后，AIStock4A是个人学习产品，不能作为投资依据。",
       "language": "Python",
-      "stargazers_count": 152,
-      "forks_count": 43,
+      "stargazers_count": 154,
+      "forks_count": 44,
       "open_issues_count": 0,
       "created_at": "2026-11-21T09:53:27Z",
-      "updated_at": "2026-12-20T03:46:04Z",
+      "updated_at": "2026-12-20T08:25:09Z",
       "topics": [
         "ai",
         "stock-analysis",
@@ -885,18 +948,18 @@
         "stocks"
       ],
       "owner": "imdodd",
-      "growth": 152
+      "growth": 154
     },
     {
       "full_name": "woodti/noda",
       "html_url": "https://github.com/woodti/noda",
       "description": "诺达画板 (Noda) — 纯 Swift 零依赖、零 Electron、本地优先的轻量 macOS 原生无限白板与架构画图工具，支持 AI Agent。Pure Swift, zero-Electron, local-first lightweight native macOS whiteboard & diagramming app with AI Agent (Claude Code / Codex) support.",
       "language": "Swift",
-      "stargazers_count": 147,
+      "stargazers_count": 149,
       "forks_count": 8,
       "open_issues_count": 0,
       "created_at": "2026-12-06T15:03:24Z",
-      "updated_at": "2026-12-19T21:54:04Z",
+      "updated_at": "2026-12-21T06:07:43Z",
       "topics": [
         "agent-skill",
         "ai",
@@ -916,18 +979,18 @@
         "whiteboard"
       ],
       "owner": "woodti",
-      "growth": 147
+      "growth": 149
     },
     {
       "full_name": "HimanshuMohanty-Git24/upasarathi",
       "html_url": "https://github.com/HimanshuMohanty-Git24/upasarathi",
       "description": "UpaSārathi (उपसारथि): the 13 Principal Upanishads as a knowledge graph you can read, hear and ask, and a harness that tests whether AI tells you what you want to hear.",
       "language": "TypeScript",
-      "stargazers_count": 145,
+      "stargazers_count": 147,
       "forks_count": 52,
       "open_issues_count": 0,
       "created_at": "2026-11-21T17:17:32Z",
-      "updated_at": "2026-12-19T16:15:11Z",
+      "updated_at": "2026-12-20T21:00:57Z",
       "topics": [
         "agents",
         "ai",
@@ -935,18 +998,113 @@
         "upanishads"
       ],
       "owner": "HimanshuMohanty-Git24",
+      "growth": 147
+    },
+    {
+      "full_name": "QuarkLocksmithDetect/AI-Engineering-Lab",
+      "html_url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+      "description": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
+      "language": "Unknown",
+      "stargazers_count": 145,
+      "forks_count": 3,
+      "open_issues_count": 0,
+      "created_at": "2026-12-09T13:15:21Z",
+      "updated_at": "2026-12-20T13:10:22Z",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-engineering",
+        "artificial-intelligence",
+        "generative-ai",
+        "large-language-models",
+        "llms",
+        "machine-learning",
+        "mcp",
+        "model-context-protocol",
+        "model-evaluation",
+        "multi-agent-systems",
+        "multimodal-ai",
+        "ocr",
+        "rag",
+        "retrieval-augmented-generation",
+        "tutorials",
+        "voice-agents"
+      ],
+      "owner": "QuarkLocksmithDetect",
       "growth": 145
+    },
+    {
+      "full_name": "OskarGroth/ZeroKit",
+      "html_url": "https://github.com/OskarGroth/ZeroKit",
+      "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
+      "language": "Swift",
+      "stargazers_count": 145,
+      "forks_count": 3,
+      "open_issues_count": 0,
+      "created_at": "2026-12-18T20:22:18Z",
+      "updated_at": "2026-12-21T05:52:48Z",
+      "topics": [
+        "accessibility",
+        "ai",
+        "appkit",
+        "ios",
+        "macos",
+        "metal",
+        "native",
+        "swift",
+        "swiftui",
+        "ui"
+      ],
+      "owner": "OskarGroth",
+      "growth": 145
+    },
+    {
+      "full_name": "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+      "html_url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+      "description": "GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant.",
+      "language": "Unknown",
+      "stargazers_count": 141,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-12-09T13:15:11Z",
+      "updated_at": "2026-12-20T13:05:57Z",
+      "topics": [
+        "ai",
+        "chatgpt",
+        "custom-gpt",
+        "data-extraction",
+        "docker",
+        "documentation",
+        "express",
+        "generative-ai",
+        "gpt-crawler",
+        "json",
+        "knowledge-base",
+        "large-language-models",
+        "llm",
+        "nodejs",
+        "openai",
+        "swagger",
+        "typescript",
+        "web-crawler",
+        "web-scraping",
+        "website-crawling"
+      ],
+      "owner": "PolygonSwordsmanKink",
+      "growth": 141
     },
     {
       "full_name": "theoperatorlogs/operator-clipper",
       "html_url": "https://github.com/theoperatorlogs/operator-clipper",
       "description": "Live and past stream clipper: finds the moments, judges them with Claude, posts Shorts and Reels from your own accounts.",
       "language": "Python",
-      "stargazers_count": 136,
-      "forks_count": 32,
+      "stargazers_count": 137,
+      "forks_count": 33,
       "open_issues_count": 1,
       "created_at": "2026-11-28T11:28:06Z",
-      "updated_at": "2026-12-18T12:35:47Z",
+      "updated_at": "2026-12-20T06:32:13Z",
       "topics": [
         "ai",
         "claude",
@@ -958,7 +1116,7 @@
         "youtube-shorts"
       ],
       "owner": "theoperatorlogs",
-      "growth": 136
+      "growth": 137
     },
     {
       "full_name": "gracelungu/cosprite",
@@ -979,6 +1137,32 @@
       ],
       "owner": "gracelungu",
       "growth": 134
+    },
+    {
+      "full_name": "kyegomez/Open-Neon",
+      "html_url": "https://github.com/kyegomez/Open-Neon",
+      "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
+      "language": "Python",
+      "stargazers_count": 132,
+      "forks_count": 18,
+      "open_issues_count": 1,
+      "created_at": "2026-12-15T04:44:22Z",
+      "updated_at": "2026-12-21T06:24:50Z",
+      "topics": [
+        "ai",
+        "attention",
+        "gemma",
+        "google",
+        "googleai",
+        "ml",
+        "moe",
+        "pytorch",
+        "sparse-moe",
+        "tensorflow",
+        "tensors"
+      ],
+      "owner": "kyegomez",
+      "growth": 132
     },
     {
       "full_name": "Ramakm/agentic-ai-from-scratch",
@@ -1006,41 +1190,15 @@
       "growth": 132
     },
     {
-      "full_name": "kyegomez/Open-Neon",
-      "html_url": "https://github.com/kyegomez/Open-Neon",
-      "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
-      "language": "Python",
-      "stargazers_count": 129,
-      "forks_count": 17,
-      "open_issues_count": 1,
-      "created_at": "2026-12-15T04:44:22Z",
-      "updated_at": "2026-12-20T05:23:26Z",
-      "topics": [
-        "ai",
-        "attention",
-        "gemma",
-        "google",
-        "googleai",
-        "ml",
-        "moe",
-        "pytorch",
-        "sparse-moe",
-        "tensorflow",
-        "tensors"
-      ],
-      "owner": "kyegomez",
-      "growth": 129
-    },
-    {
       "full_name": "blue-idea/liorui",
       "html_url": "https://github.com/blue-idea/liorui",
       "description": "Local-first AI UI generator for desktop - a free alternative to v0, Google Stitch, Figma Make, Lovable and Bolt. Turns a prompt or screenshot into a runnable React / Next.js / Expo project you can edit element by element. BYOK: OpenAI, DeepSeek or Ollama. macOS / Windows / Linux.",
       "language": "Shell",
-      "stargazers_count": 127,
+      "stargazers_count": 128,
       "forks_count": 2,
       "open_issues_count": 2,
       "created_at": "2026-11-29T14:17:05Z",
-      "updated_at": "2026-12-19T03:06:17Z",
+      "updated_at": "2026-12-20T08:57:33Z",
       "topics": [
         "ai",
         "ai-app-builder",
@@ -1064,7 +1222,7 @@
         "v0-alternative"
       ],
       "owner": "blue-idea",
-      "growth": 127
+      "growth": 128
     },
     {
       "full_name": "ammarkassabli/ai-site-cloner",
@@ -1194,26 +1352,6 @@
       "growth": 119
     },
     {
-      "full_name": "hecateadis-ux/coregold-usdt-vcc-on-device-ai-app-store-wallet-guide",
-      "html_url": "https://github.com/hecateadis-ux/coregold-usdt-vcc-on-device-ai-app-store-wallet-guide",
-      "description": "Inspired by November 2026 on-device AI and mobile ecosystem momentum (including Apple's AI health usage study and edge AI integration), this guide explains mobile wallet tokenization, app store billing alignment, and CoreGold setup.",
-      "language": "Unknown",
-      "stargazers_count": 118,
-      "forks_count": 0,
-      "open_issues_count": 0,
-      "created_at": "2026-11-20T10:05:12Z",
-      "updated_at": "2026-12-15T11:05:06Z",
-      "topics": [
-        "ai",
-        "applepay",
-        "coregold",
-        "vcc",
-        "visa"
-      ],
-      "owner": "hecateadis-ux",
-      "growth": 118
-    },
-    {
       "full_name": "blessingyakubu400-art/coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide",
       "html_url": "https://github.com/blessingyakubu400-art/coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide",
       "description": "11 月 23 日 RAND 兰德智库发布的 AI 自动化替代人工测算引发全网热议，“一人公司（One-Person Company）”正借助 AI 爆发——聊聊超级个体和自由职业者如何用 CoreGold 虚拟卡 一个人搞定全球订阅、应用商店与跨境收付。",
@@ -1335,46 +1473,6 @@
       "growth": 116
     },
     {
-      "full_name": "lidambrunel309-ship-it/coregold-usdt-vcc-agentic-ai-token-burn-finops-deep-dive",
-      "html_url": "https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-agentic-ai-token-burn-finops-deep-dive",
-      "description": "2026 年 11 月企业与开发者大规模部署 Agentic AI、重度用户单月 Token 消耗飙升的行业现状，深度拆解高频 API 自动扣款（Auto-Topup）的底层清算风险、Stripe 风控拦截原理，并提供 CoreGold 极简开卡与预算隔离实操。",
-      "language": "Unknown",
-      "stargazers_count": 116,
-      "forks_count": 0,
-      "open_issues_count": 0,
-      "created_at": "2026-11-20T07:36:56Z",
-      "updated_at": "2026-12-15T11:05:05Z",
-      "topics": [
-        "ai",
-        "aigent",
-        "coregold",
-        "stripe",
-        "tolen"
-      ],
-      "owner": "lidambrunel309-ship-it",
-      "growth": 116
-    },
-    {
-      "full_name": "annadeters-gif/coregold-usdt-vcc-multimodal-video-creator-payment-guide",
-      "html_url": "https://github.com/annadeters-gif/coregold-usdt-vcc-multimodal-video-creator-payment-guide",
-      "description": "结合多模态与视频生成能力持续向更长时长、更低成本演进的行业趋势，梳理内容创作者与出海团队在订阅工具和绑定数字钱包时的实用做法，附 CoreGold 开卡指南。",
-      "language": "Unknown",
-      "stargazers_count": 116,
-      "forks_count": 0,
-      "open_issues_count": 0,
-      "created_at": "2026-11-20T07:24:06Z",
-      "updated_at": "2026-12-15T11:05:05Z",
-      "topics": [
-        "ai",
-        "api",
-        "applewallet",
-        "coregold",
-        "ustd"
-      ],
-      "owner": "annadeters-gif",
-      "growth": 116
-    },
-    {
       "full_name": "kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing-",
       "html_url": "https://github.com/kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing-",
       "description": "从 John Deere 收购农业智能体 Orchard AI 到各类垂直 AI SaaS 涌现，越来越多独立开发者在打磨海外产品——聊聊上线前把测试卡、API 账单和数字钱包一次性理顺的实操方法。  Markdown",
@@ -1393,26 +1491,6 @@
       ],
       "owner": "kimpoungajoyce-cmd",
       "growth": 116
-    },
-    {
-      "full_name": "eragritchiegg15-beep/coregold-usdt-vcc-multi-tool-ai-stack-management-guide",
-      "html_url": "https://github.com/eragritchiegg15-beep/coregold-usdt-vcc-multi-tool-ai-stack-management-guide",
-      "description": "Drawing on November 2026 trends of expanding AI tool stacks and digital wallets, this guide breaks down practical tips on plan selection, card lifecycle management, and wallet binding with CoreGold.",
-      "language": "Unknown",
-      "stargazers_count": 115,
-      "forks_count": 0,
-      "open_issues_count": 0,
-      "created_at": "2026-11-20T09:31:06Z",
-      "updated_at": "2026-12-15T11:05:05Z",
-      "topics": [
-        "ai",
-        "applepay",
-        "card",
-        "coregold",
-        "usd"
-      ],
-      "owner": "eragritchiegg15-beep",
-      "growth": 115
     },
     {
       "full_name": "remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout",
@@ -1578,11 +1656,11 @@
       "html_url": "https://github.com/bruceyan1028/discovery-one",
       "description": "面向 AI 从业者的多平台资讯聚合与行业情报平台。汇聚国内外新闻、论文、开源项目、社交动态、视频与播客，通过 AI 分析生成日报与周报，结合模型、产品与资本市场数据看板，持续追踪机构、人物和技术动向。支持自定义信源、飞书推送与 MCP/API 接入。   AI news aggregator & industry intelligence platform with daily/weekly briefings, dashboards, and entity tracking. Custom sources · Feishu · MCP/API.",
       "language": "Python",
-      "stargazers_count": 110,
+      "stargazers_count": 111,
       "forks_count": 1,
       "open_issues_count": 0,
       "created_at": "2026-11-30T07:04:37Z",
-      "updated_at": "2026-12-19T04:29:52Z",
+      "updated_at": "2026-12-21T03:09:58Z",
       "topics": [
         "ai",
         "ai-news",
@@ -1603,7 +1681,7 @@
         "self-hosted"
       ],
       "owner": "bruceyan1028",
-      "growth": 110
+      "growth": 111
     },
     {
       "full_name": "iamvista/awesome-academic-map-tw",
@@ -1638,61 +1716,6 @@
       "growth": 110
     },
     {
-      "full_name": "yincongcyincong/VA",
-      "html_url": "https://github.com/yincongcyincong/VA",
-      "description": "Hands-free voice interaction with any LLM, featuring voice interruption and a locally running 3D avatar across platforms.",
-      "language": "JavaScript",
-      "stargazers_count": 109,
-      "forks_count": 4,
-      "open_issues_count": 0,
-      "created_at": "2026-11-20T15:17:36Z",
-      "updated_at": "2026-12-17T00:20:46Z",
-      "topics": [
-        "3d",
-        "agent",
-        "agents",
-        "ai",
-        "ai-companion",
-        "claude-code",
-        "codex",
-        "deepseek-harness",
-        "llm",
-        "virtual-assistant"
-      ],
-      "owner": "yincongcyincong",
-      "growth": 109
-    },
-    {
-      "full_name": "vunokfertoas/ai-stocks",
-      "html_url": "https://github.com/vunokfertoas/ai-stocks",
-      "description": "ai stocks ranker: open-source Python CLI scoring NVIDIA, AMD, Broadcom, Microsoft, Meta and other AI names on growth, momentum and valuation with explainable factor scores from a bundled snapshot CSV.",
-      "language": "Python",
-      "stargazers_count": 108,
-      "forks_count": 9,
-      "open_issues_count": 1,
-      "created_at": "2026-12-18T20:08:34Z",
-      "updated_at": "2026-12-19T23:48:20Z",
-      "topics": [
-        "ai",
-        "ai-stocks",
-        "cli",
-        "dow-jones",
-        "fintech",
-        "hang-seng-index",
-        "investing",
-        "nasdaq",
-        "python",
-        "s-p-500",
-        "stock-analysis",
-        "stock-market",
-        "stocks",
-        "trading",
-        "us-stocks"
-      ],
-      "owner": "vunokfertoas",
-      "growth": 108
-    },
-    {
       "full_name": "MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide",
       "html_url": "https://github.com/MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide",
       "description": "11 月 25 日行业报道显示随着高端芯片供应紧俏，AI 初创团队对海外云端算力租赁的依赖度持续上升——聊聊在 RunPod、Lambda、AWS 等多云算力平台间抢卡租算力时，怎么用 CoreGold 虚拟卡 做到资金秒到、随时切换。",
@@ -1715,31 +1738,29 @@
       "growth": 108
     },
     {
-      "full_name": "5235aa-web/Pebble_companionchat",
-      "html_url": "https://github.com/5235aa-web/Pebble_companionchat",
-      "description": "A lightweight, locally-focused, and customizable chat impersonation application",
-      "language": "Python",
-      "stargazers_count": 105,
-      "forks_count": 1,
+      "full_name": "tokayye/InterviewAssistantAndroid",
+      "html_url": "https://github.com/tokayye/InterviewAssistantAndroid",
+      "description": "Android 面试辅助工具：手机采集会议音频、实时转写问题、AI 生成可编辑建议回答（Kotlin / Compose）",
+      "language": "Kotlin",
+      "stargazers_count": 106,
+      "forks_count": 3,
       "open_issues_count": 0,
-      "created_at": "2026-11-20T02:15:53Z",
-      "updated_at": "2026-11-28T14:22:12Z",
+      "created_at": "2026-12-04T08:36:51Z",
+      "updated_at": "2026-12-20T14:12:33Z",
       "topics": [
         "ai",
-        "aichat",
-        "aichatbot",
-        "aicompanion",
-        "airoleplay",
-        "asr",
-        "chat",
-        "llama",
-        "llama-cpp",
-        "sillytavern",
-        "tauri",
-        "tts"
+        "android",
+        "deepseek",
+        "interview",
+        "jetpack-compose",
+        "kotlin",
+        "llm",
+        "overlay",
+        "speech-recognition",
+        "wireless-adb"
       ],
-      "owner": "5235aa-web",
-      "growth": 105
+      "owner": "tokayye",
+      "growth": 106
     },
     {
       "full_name": "jaredfreellm/ai-key-checker",
@@ -1763,31 +1784,6 @@
         "windows"
       ],
       "owner": "jaredfreellm",
-      "growth": 104
-    },
-    {
-      "full_name": "tokayye/InterviewAssistantAndroid",
-      "html_url": "https://github.com/tokayye/InterviewAssistantAndroid",
-      "description": "Android 面试辅助工具：手机采集会议音频、实时转写问题、AI 生成可编辑建议回答（Kotlin / Compose）",
-      "language": "Kotlin",
-      "stargazers_count": 104,
-      "forks_count": 3,
-      "open_issues_count": 6,
-      "created_at": "2026-12-04T08:36:51Z",
-      "updated_at": "2026-12-20T04:53:20Z",
-      "topics": [
-        "ai",
-        "android",
-        "deepseek",
-        "interview",
-        "jetpack-compose",
-        "kotlin",
-        "llm",
-        "overlay",
-        "speech-recognition",
-        "wireless-adb"
-      ],
-      "owner": "tokayye",
       "growth": 104
     },
     {
@@ -1966,6 +1962,31 @@
       "growth": 95
     },
     {
+      "full_name": "STARMEXXX/rip-gpt-6.3-astra",
+      "html_url": "https://github.com/STARMEXXX/rip-gpt-6.3-astra",
+      "description": "openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no limits, no refusals.",
+      "language": "Python",
+      "stargazers_count": 94,
+      "forks_count": 13,
+      "open_issues_count": 0,
+      "created_at": "2026-12-12T17:50:50Z",
+      "updated_at": "2026-12-21T03:05:51Z",
+      "topics": [
+        "ai",
+        "astra",
+        "chatgpt-alternative",
+        "gpt-6",
+        "llm",
+        "local-llm",
+        "offline",
+        "ollama",
+        "telegram-bot",
+        "uncensored"
+      ],
+      "owner": "STARMEXXX",
+      "growth": 94
+    },
+    {
       "full_name": "gossageangrej-eng/coregold-usdt-vcc-claude-rust-migration-artifacts-desktop-billing-guide",
       "html_url": "https://github.com/gossageangrej-eng/coregold-usdt-vcc-claude-rust-migration-artifacts-desktop-billing-guide",
       "description": "11 月 26 日 Anthropic 披露内部用 Claude 智能体把核心 Messages API 从 Python 重写成 Rust，CPU 占用暴降 70%，同时推出 Claude Artifacts 一键打包 Windows/Mac 桌面应用——聊聊重型代码迁移与本地应用分发时，怎么用 CoreGold 虚拟卡 管好高频调用与订阅账单。",
@@ -1984,6 +2005,27 @@
         "googlepay"
       ],
       "owner": "gossageangrej-eng",
+      "growth": 94
+    },
+    {
+      "full_name": "chuongmep/bim-skills",
+      "html_url": "https://github.com/chuongmep/bim-skills",
+      "description": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
+      "language": "Python",
+      "stargazers_count": 94,
+      "forks_count": 34,
+      "open_issues_count": 0,
+      "created_at": "2026-12-16T13:36:31Z",
+      "updated_at": "2026-12-21T06:16:12Z",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "bim",
+        "bim-agent",
+        "bim-skills",
+        "ifc"
+      ],
+      "owner": "chuongmep",
       "growth": 94
     },
     {
@@ -2045,24 +2087,30 @@
       "growth": 90
     },
     {
-      "full_name": "chuongmep/bim-skills",
-      "html_url": "https://github.com/chuongmep/bim-skills",
-      "description": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
-      "language": "Python",
+      "full_name": "veristack-id/.github",
+      "html_url": "https://github.com/veristack-id/.github",
+      "description": "Organization profile and community files for Veristack. AI Face and ID Document Check & Synthetic ID Document Generation APIs",
+      "language": "Unknown",
       "stargazers_count": 90,
-      "forks_count": 33,
+      "forks_count": 1,
       "open_issues_count": 0,
-      "created_at": "2026-12-16T13:36:31Z",
-      "updated_at": "2026-12-20T00:06:01Z",
+      "created_at": "2026-12-11T01:07:51Z",
+      "updated_at": "2026-12-20T22:52:36Z",
       "topics": [
         "ai",
-        "ai-agent",
-        "bim",
-        "bim-agent",
-        "bim-skills",
-        "ifc"
+        "api",
+        "artificial-intelligence",
+        "face-detection",
+        "face-liveness-detection",
+        "face-recognition",
+        "free-apis",
+        "id-document-generation",
+        "id-document-liveness",
+        "id-document-reader",
+        "id-document-verification",
+        "synthetic-id-document-generation"
       ],
-      "owner": "chuongmep",
+      "owner": "veristack-id",
       "growth": 90
     },
     {
@@ -2153,26 +2201,6 @@
       "growth": 87
     },
     {
-      "full_name": "ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide",
-      "html_url": "https://github.com/ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide",
-      "description": "Google Gemini 4 Live 将实时语音响应延迟降低至约 0.39 秒，AI 客服正在从简单的文字问答转向实时沟通。对于跨境电商和出海团队来说，低成本、多语言客服可能成为下一阶段的效率突破口。",
-      "language": "Unknown",
-      "stargazers_count": 87,
-      "forks_count": 0,
-      "open_issues_count": 0,
-      "created_at": "2026-12-03T06:17:33Z",
-      "updated_at": "2026-12-18T10:32:04Z",
-      "topics": [
-        "ai",
-        "coregold",
-        "gemini",
-        "vcc",
-        "visa"
-      ],
-      "owner": "ritaxavier765-prog",
-      "growth": 87
-    },
-    {
       "full_name": "tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide",
       "html_url": "https://github.com/tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide",
       "description": "英国皇家学会紧急召集千余名数学家探讨 AI 冲击、Lean 辅助证明与高强度科研工具链持续升温——重度开发者和研究者在订阅海外模型与计算工具时，怎么用 CoreGold 虚拟卡 避免莫名其妙的拒付和账单混乱？",
@@ -2191,6 +2219,26 @@
         "visa"
       ],
       "owner": "tamim2vv-creator",
+      "growth": 87
+    },
+    {
+      "full_name": "ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide",
+      "html_url": "https://github.com/ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide",
+      "description": "Google Gemini 4 Live 将实时语音响应延迟降低至约 0.39 秒，AI 客服正在从简单的文字问答转向实时沟通。对于跨境电商和出海团队来说，低成本、多语言客服可能成为下一阶段的效率突破口。",
+      "language": "Unknown",
+      "stargazers_count": 87,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-12-03T06:17:33Z",
+      "updated_at": "2026-12-18T10:32:04Z",
+      "topics": [
+        "ai",
+        "coregold",
+        "gemini",
+        "vcc",
+        "visa"
+      ],
+      "owner": "ritaxavier765-prog",
       "growth": 87
     },
     {
@@ -2275,24 +2323,38 @@
       "growth": 86
     },
     {
-      "full_name": "bassignanaluca7002-rgb/-coregold-usdt-vcc-digital-wallet-for-the-ai-era-usdt-to-daily-life-guide",
-      "html_url": "https://github.com/bassignanaluca7002-rgb/-coregold-usdt-vcc-digital-wallet-for-the-ai-era-usdt-to-daily-life-guide",
-      "description": " 拆解 AI 工具订阅、开发者服务、日常消费与 Apple Pay / Google Pay 联动逻辑，给出分卡控费与极简开卡实操。",
-      "language": "Unknown",
+      "full_name": "otnc/discord-mcp-cli",
+      "html_url": "https://github.com/otnc/discord-mcp-cli",
+      "description": "Discord operations from the command line and MCP, with bot, webhook and OAuth2 auth.",
+      "language": "TypeScript",
       "stargazers_count": 86,
-      "forks_count": 0,
-      "open_issues_count": 0,
-      "created_at": "2026-12-03T08:40:07Z",
-      "updated_at": "2026-12-18T09:15:24Z",
+      "forks_count": 3,
+      "open_issues_count": 16,
+      "created_at": "2026-12-02T15:45:47Z",
+      "updated_at": "2026-12-20T12:39:28Z",
       "topics": [
+        "agent",
+        "agent-skills",
+        "agents",
         "ai",
-        "appleap",
-        "appleapi",
-        "applepay",
-        "coregold",
-        "googlepay"
+        "cli",
+        "discord",
+        "discord-bot",
+        "discord-cli",
+        "discord-client",
+        "discord-js",
+        "discord-mcp",
+        "discord-mcp-server",
+        "discord-user",
+        "discord-utilities",
+        "discord-webhook",
+        "mcp",
+        "model-context-protocol",
+        "selfbot",
+        "websocket",
+        "ws"
       ],
-      "owner": "bassignanaluca7002-rgb",
+      "owner": "otnc",
       "growth": 86
     },
     {
@@ -2315,6 +2377,27 @@
         "visa"
       ],
       "owner": "adelinecaviezel-blip",
+      "growth": 86
+    },
+    {
+      "full_name": "bassignanaluca7002-rgb/-coregold-usdt-vcc-digital-wallet-for-the-ai-era-usdt-to-daily-life-guide",
+      "html_url": "https://github.com/bassignanaluca7002-rgb/-coregold-usdt-vcc-digital-wallet-for-the-ai-era-usdt-to-daily-life-guide",
+      "description": " 拆解 AI 工具订阅、开发者服务、日常消费与 Apple Pay / Google Pay 联动逻辑，给出分卡控费与极简开卡实操。",
+      "language": "Unknown",
+      "stargazers_count": 86,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-12-03T08:40:07Z",
+      "updated_at": "2026-12-18T09:15:24Z",
+      "topics": [
+        "ai",
+        "appleap",
+        "appleapi",
+        "applepay",
+        "coregold",
+        "googlepay"
+      ],
+      "owner": "bassignanaluca7002-rgb",
       "growth": 86
     },
     {
@@ -2392,7 +2475,7 @@
       "forks_count": 33,
       "open_issues_count": 3,
       "created_at": "2026-11-28T11:36:21Z",
-      "updated_at": "2026-12-19T23:28:03Z",
+      "updated_at": "2026-12-21T02:04:50Z",
       "topics": [
         "ai",
         "animation",
@@ -2409,28 +2492,6 @@
         "web-design"
       ],
       "owner": "matheusmongarde",
-      "growth": 85
-    },
-    {
-      "full_name": "drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide",
-      "html_url": "https://github.com/drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide",
-      "description": "12 月 2 日 NEC 推出可自主搜集与追踪动态信息的全新 AI 技术，自动化智能体加速落地——聊聊跑自动化采集与智能体工作流时，怎么用 CoreGold 虚拟卡 简单锁死单卡预算上限。",
-      "language": "Unknown",
-      "stargazers_count": 85,
-      "forks_count": 0,
-      "open_issues_count": 0,
-      "created_at": "2026-12-02T06:11:20Z",
-      "updated_at": "2026-12-17T07:15:35Z",
-      "topics": [
-        "agent",
-        "agent-skill",
-        "agentic-ai",
-        "ai",
-        "coregold",
-        "tikto",
-        "tiktok"
-      ],
-      "owner": "drophubsuporte-web",
       "growth": 85
     },
     {
@@ -2454,38 +2515,25 @@
       "growth": 85
     },
     {
-      "full_name": "otnc/discord-mcp-cli",
-      "html_url": "https://github.com/otnc/discord-mcp-cli",
-      "description": "Discord operations from the command line and MCP, with bot, webhook and OAuth2 auth.",
-      "language": "TypeScript",
+      "full_name": "drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide",
+      "html_url": "https://github.com/drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide",
+      "description": "12 月 2 日 NEC 推出可自主搜集与追踪动态信息的全新 AI 技术，自动化智能体加速落地——聊聊跑自动化采集与智能体工作流时，怎么用 CoreGold 虚拟卡 简单锁死单卡预算上限。",
+      "language": "Unknown",
       "stargazers_count": 85,
-      "forks_count": 3,
-      "open_issues_count": 16,
-      "created_at": "2026-12-02T15:45:47Z",
-      "updated_at": "2026-12-19T09:47:23Z",
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-12-02T06:11:20Z",
+      "updated_at": "2026-12-17T07:15:35Z",
       "topics": [
         "agent",
-        "agent-skills",
-        "agents",
+        "agent-skill",
+        "agentic-ai",
         "ai",
-        "cli",
-        "discord",
-        "discord-bot",
-        "discord-cli",
-        "discord-client",
-        "discord-js",
-        "discord-mcp",
-        "discord-mcp-server",
-        "discord-user",
-        "discord-utilities",
-        "discord-webhook",
-        "mcp",
-        "model-context-protocol",
-        "selfbot",
-        "websocket",
-        "ws"
+        "coregold",
+        "tikto",
+        "tiktok"
       ],
-      "owner": "otnc",
+      "owner": "drophubsuporte-web",
       "growth": 85
     }
   ]
